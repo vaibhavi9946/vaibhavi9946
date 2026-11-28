@@ -12,6 +12,7 @@ I'm currently strengthening my frontend development skills and exploring React w
 - HTML
 - CSS
 - JavaScript
+- Bootstrap
 - React (Learning)
 - Git & GitHub
 
