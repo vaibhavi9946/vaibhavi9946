@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**vaibhavi9946/vaibhavi9946** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vaibhavi Ghorpade! 👋
 
-Here are some ideas to get you started:
+🎓 BE Computer Engineering Graduate (2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Full Stack Developer interested in building web applications and learning new technologies.
+
+I'm currently strengthening my frontend development skills and exploring React while working on practical projects.
+
+### 💻 Skills & Technologies
+
+- HTML
+- CSS
+- JavaScript
+- React (Learning)
+- Git & GitHub
+
+### 🚀 My Projects
+
+**1. Brain Tumor Detection and Classification**
+
+A deep learning-based project that classifies brain MRI images into four categories.
+
+[View Project](https://github.com/vaibhavi9946/Brain-Tumor-Detection-and-Classification)
+
+**2. Simon Says Game**
+
+A browser-based memory game built using HTML, CSS and JavaScript.
+
+[View Project](https://github.com/vaibhavi9946/Simon-Says-Game)
+
+### 🎯 Current Goals
+
+- Improve my frontend development skills.
+- Learn React and full-stack development.
+- Build practical projects.
+- Prepare for software development opportunities.
+
+### 📫 Connect With Me
+
+- GitHub: [vaibhavi9946](https://github.com/vaibhavi9946)
